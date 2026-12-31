@@ -9,7 +9,7 @@ Open source keyboards: PCB (KiCad), 3D printed cases and build guides.
 | [Kanagawa rev1](Kanagawa/rev1) | First version, no RGB per key | Elite-C | Replaced by rev2.1 |
 | [Pallas](Pallas) | 75 keys, inspired by the Alice layout | Elite-C | Prototype, rev 0.3 |
 
-Wonderland, a later board with an integrated RP2040, is on the [`Wonderland`](https://github.com/Ciaanh/keyboards/tree/Wonderland) branch.
+Wonderland, an unfinished board that was never manufactured, is on the [`Wonderland`](https://github.com/Ciaanh/keyboards/tree/Wonderland) branch.
 
 ## Other folders
 
