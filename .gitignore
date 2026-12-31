@@ -1,0 +1,14 @@
+# KiCad local files
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+*.kicad_*-bak
+*.sch-bak
+_autosave-*
+~*.lck
+.svg2shenzhen-cache/
+
+# OS files
+.DS_Store
+Thumbs.db
