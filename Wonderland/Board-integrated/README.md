@@ -10,13 +10,18 @@ et `generated_pcbs/bom/` datent de la version avec encodeur. Les régénérer av
 
 ## Alimentation des LED
 
-86 SK6803MINI-E en 5 V (83 touches et 3 voyants latéraux), un condensateur de 100 nF par LED, données adaptées en 5 V par un
-74AHCT2G125. Limiter la luminosité à 100/255 dans le firmware.
+86 SK6803MINI-E en 5 V (83 touches et 3 voyants latéraux), sans condensateur par LED
+(choix du projet), données adaptées en 5 V par un 74AHCT2G125. Limiter la luminosité à 100/255 dans le firmware.
 
 | Signal | Broche RP2040 |
 | --- | --- |
 | Données des 83 LED des touches | inchangée (`RGB_Matrix`) |
 | Données des 3 voyants latéraux, puis du connecteur J3 | GPIO16 |
+
+## Règles de tracé
+
+- Tous les composants CMS sont sur la face du dessous.
+- Zone interdite au cuivre de 0,5 mm le long du contour (« Bord 0,5 mm »).
 
 ## Crédits
 
