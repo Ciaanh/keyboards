@@ -20,3 +20,20 @@ Wonderland, a more modern take on Pallas, is still being designed on the [`Wonde
 ## Firmware
 
 The QMK firmware is in the [`ciaanh`](https://github.com/Ciaanh/qmk_firmware/tree/ciaanh/keyboards/ciaanh) branch of the QMK fork.
+
+## License
+
+Copyright Ciaanh 2020-2026.
+
+This source describes Open Hardware and is licensed under the CERN-OHL-S v2. You may redistribute and modify it and make products using it under the terms of the [CERN-OHL-S v2](LICENSE.txt). It is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE. Please see the CERN-OHL-S v2 for applicable conditions.
+
+Source location: https://github.com/Ciaanh/keyboards
+
+This license does not cover the parts made by others, which keep their own terms:
+
+- `generate_pcbs.py` scripts: derived from [Ergoslab](https://github.com/tomsaleeba/ergoslab) by Tom Saleeba, [MIT](LICENSES/ergoslab-MIT.txt)
+- `kicad/keyboard.3dshapes/`: 3D models from several authors. `USB4085-GF-A_REVA4.step` is CC BY-ND 4.0 (CADENAS)
+- Keebio footprints and other third-party footprints and symbols in `kicad/` and `Pallas/libraries/`
+- `Kanagawa/Oled/font.c` and `Kanagawa/Oled/oledfont.c`: standard OLED fonts
+- `Kanagawa/rev2.1/Firmware/`: built from QMK, under the licenses of QMK
+- `talk/`: the talk and its pictures
