@@ -8,6 +8,20 @@ Prototype jamais fabriqué. À relire dans KiCad (ERC compris) avant toute comma
 **Fichiers de fabrication périmés :** les dossiers `jlcpcb/`, `bom/`, `generated_pcbs/*-jlcpcb/`
 et `generated_pcbs/bom/` datent de la version avec encodeur. Les régénérer avant de commander.
 
+## Prise USB
+
+La prise USB-C est sur une petite carte séparée, la Unified Daughterboard C5 en version JST
+(https://github.com/Unified-Daughterboard/UDB-C-JSH, MIT), reliée à J1 par un câble JST SH 4 fils droit (1:1).
+
+| Broche de J1 | Signal |
+| --- | --- |
+| 1 | 5 V |
+| 2 | D- |
+| 3 | D+ |
+| 4 | Masse |
+
+Vérifier cet ordre au multimètre avant le premier branchement.
+
 ## Alimentation des LED
 
 86 SK6803MINI-E en 5 V (83 touches et 3 voyants latéraux), sans condensateur par LED
