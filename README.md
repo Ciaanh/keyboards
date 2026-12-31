@@ -20,7 +20,7 @@ Wonderland, a more modern take on Pallas, is still being designed on the [`Wonde
 
 ## Firmware
 
-The QMK firmware is in the [`ciaanh`](https://github.com/Ciaanh/qmk_firmware/tree/ciaanh/keyboards/ciaanh) branch of the QMK fork.
+The QMK firmware is in [`keyboards/ciaanh`](https://github.com/Ciaanh/qmk_firmware/tree/master/keyboards/ciaanh) of the QMK fork.
 
 ## License
 
