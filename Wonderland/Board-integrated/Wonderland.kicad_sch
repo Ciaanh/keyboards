@@ -20537,6 +20537,63 @@
     (uuid 002c6e61-9144-5d7b-b6c0-f6b7e875327d)
   )
 
+  (symbol (lib_id "Device:C_Small") (at 492.76 236.22 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 36507e3a-3c45-5654-adbe-05eb4bba9312)
+    (property "Reference" "C18" (at 493.96 235.02 0)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Value" "10uF" (at 493.96 237.62 0)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 492.76 236.22 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "~" (at 492.76 236.22 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "LCSC" "C15850" (at 492.76 236.22 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (pin "1" (uuid 9869d6b3-1df3-508d-a1fc-d0b376fcb737))
+    (pin "2" (uuid da713d2f-aafc-545d-ae77-7cfe98e69c56))
+    (instances
+      (project "Wonderland"
+        (path "/ba62e47e-9e07-4e97-ab08-24b670d50f97"
+          (reference "C18") (unit 1)
+        )
+      )
+    )
+  )
+
+  (wire (pts (xy 482.6 226.06) (xy 492.76 226.06))
+    (stroke (width 0) (type default))
+    (uuid 608b1dd0-7a41-5019-8e1a-e3bed7ac9570)
+  )
+
+  (wire (pts (xy 492.76 226.06) (xy 492.76 233.68))
+    (stroke (width 0) (type default))
+    (uuid ce2e5c45-7bde-5e87-b136-8acce7c3b594)
+  )
+
+  (wire (pts (xy 482.6 246.38) (xy 492.76 246.38))
+    (stroke (width 0) (type default))
+    (uuid 1fcd6e72-a151-525d-9d17-8f7ec210938f)
+  )
+
+  (wire (pts (xy 492.76 246.38) (xy 492.76 238.76))
+    (stroke (width 0) (type default))
+    (uuid 0bd5e1a7-7507-5658-af5f-f67178fc816d)
+  )
+
+  (junction (at 482.6 226.06) (diameter 0) (color 0 0 0 0)
+    (uuid 191858be-a1c1-5d43-84a5-1061ebaec942)
+  )
+
+  (junction (at 482.6 246.38) (diameter 0) (color 0 0 0 0)
+    (uuid 4312e397-a0a2-5add-b1f8-a6461b196c37)
+  )
+
   (symbol (lib_id "Device:R_Small") (at 519.43 237.49 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 1f5df27f-dd8f-52b8-b482-b74b2d30be87)
