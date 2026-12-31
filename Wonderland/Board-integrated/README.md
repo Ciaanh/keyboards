@@ -1,0 +1,24 @@
+# Wonderland, carte intégrée
+
+Prototype jamais fabriqué. À relire dans KiCad (ERC compris) avant toute commande.
+
+- `Wonderland.kicad_sch`, `Wonderland.kicad_pcb` : carte principale.
+- `generated_pcbs/` : plaque et carte produites par `generate_pcbs.py`.
+
+**Fichiers de fabrication périmés :** les dossiers `jlcpcb/`, `bom/`, `generated_pcbs/*-jlcpcb/`
+et `generated_pcbs/bom/` datent de la version avec encodeur. Les régénérer avant de commander.
+
+## Alimentation des LED
+
+86 SK6803MINI-E en 5 V (83 touches et 3 voyants latéraux), un condensateur de 100 nF par LED, données adaptées en 5 V par un
+74AHCT2G125. Limiter la luminosité à 100/255 dans le firmware.
+
+| Signal | Broche RP2040 |
+| --- | --- |
+| Données des 83 LED des touches | inchangée (`RGB_Matrix`) |
+| Données des 3 voyants latéraux, puis du connecteur J3 | GPIO16 |
+
+## Crédits
+
+- Molette THQWGD001C : Taro Hayashi, CC BY 4.0, https://github.com/Taro-Hayashi/THQWGD001 (empreinte adaptée).
+- Filtrage du 5 V (ferrite et Zener 5,6 V) inspiré du clavier MNT Reform, MNT Research, CERN-OHL-S 2.0.
