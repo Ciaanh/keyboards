@@ -29,8 +29,19 @@ Vérifier cet ordre au multimètre avant le premier branchement.
 
 | Signal | Broche RP2040 |
 | --- | --- |
-| Données des 83 LED des touches | inchangée (`RGB_Matrix`) |
+| Données des 83 LED des touches (`RGB_Matrix`) | GPIO9 |
+| `col12` | GPIO7 |
+| `col13` | GPIO8 |
 | Données des 3 voyants latéraux, puis du connecteur J3 | GPIO16 |
+
+## RP2040
+
+Le RP2040 est au centre, à la place de l'ancienne vis centrale. Le placement suit le guide
+« Hardware design with RP2040 » (PDF dans ce dossier).
+
+- Quartz Y1 : ABM8-272-T3 (12 MHz, 10 pF, 50 Ω) avec deux condensateurs de 15 pF (C2, C3).
+- Aucune piste étrangère sous le quartz ni sous la liaison USB ; la masse y reste continue sur l'autre face.
+- Sans vis centrale, la carte n'est plus fixée sur environ 18 cm au milieu : prévoir un appui dans le boîtier.
 
 ## Règles de tracé
 
