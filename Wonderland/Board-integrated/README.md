@@ -5,8 +5,25 @@ Prototype jamais fabriqué. À relire dans KiCad (ERC compris) avant toute comma
 - `Wonderland.kicad_sch`, `Wonderland.kicad_pcb` : carte principale.
 - `generated_pcbs/` : plaque et carte produites par `generate_pcbs.py`.
 
-**Fichiers de fabrication périmés :** les dossiers `jlcpcb/`, `bom/`, `generated_pcbs/*-jlcpcb/`
-et `generated_pcbs/bom/` datent de la version avec encodeur. Les régénérer avant de commander.
+## Fabrication (JLCPCB)
+
+`python3 generate_fabrication.py` (KiCad 7 ou plus) régénère les fichiers ci-dessous.
+Le relancer après chaque modification du PCB, une fois le DRC passé et les zones remplies.
+
+| À envoyer | Fichier |
+| --- | --- |
+| Carte, Gerber et perçages | `jlcpcb/production_files/GERBER-Wonderland.zip` |
+| Carte, composants à souder | `jlcpcb/production_files/BOM-Wonderland.csv` |
+| Carte, positions | `jlcpcb/production_files/CPL-Wonderland.csv` |
+| Plaque, Gerber et perçages | `generated_pcbs/plate-jlcpcb/production_files/GERBER-plate.zip` |
+
+- Carte : 2 couches, 1,6 mm, assemblage sur la face du dessous (« bottom ») uniquement.
+- À souder à la main : 83 sockets CPG151101S11, 86 LED SK6803MINI-E, les deux boutons, la molette et J3.
+  Aide au repérage : `bom/ibom.html`.
+- `generated_pcbs/middle.kicad_pcb` a le même cuivre et le même contour que la carte : ne pas le commander en plus.
+- Avant de payer, contrôler dans l'aperçu de JLCPCB la broche 1 de U1, U2, U3, U4, U5 et J1,
+  et la cathode de D1 et des diodes 1N4148. Les angles viennent de tables publiques et n'ont pas été
+  comparés aux empreintes de JLCPCB. U5 et J1 sont les moins sûrs.
 
 ## Prise USB
 
