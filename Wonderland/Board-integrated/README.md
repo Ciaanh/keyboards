@@ -41,7 +41,12 @@ Le RP2040 est au centre, à la place de l'ancienne vis centrale. Le placement su
 
 - Quartz Y1 : ABM8-272-T3 (12 MHz, 10 pF, 50 Ω) avec deux condensateurs de 15 pF (C2, C3).
 - Aucune piste étrangère sous le quartz ni sous la liaison USB ; la masse y reste continue sur l'autre face.
-- Sans vis centrale, la carte n'est plus fixée sur environ 18 cm au milieu : prévoir un appui dans le boîtier.
+- Sans vis centrale, la carte n'est plus fixée sur environ 18 cm au milieu : le boîtier doit l'y soutenir.
+
+## Molette
+
+Molette THQWGD001C aux dimensions d'origine (roue de 18 mm), axe gauche-droite : défilement vertical.
+L'encodeur est à gauche, le bouton du clic à droite. Si le sens est inversé, permuter A et B dans le firmware.
 
 ## Règles de tracé
 
